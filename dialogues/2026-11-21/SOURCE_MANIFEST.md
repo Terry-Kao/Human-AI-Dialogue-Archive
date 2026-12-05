@@ -2,7 +2,7 @@
 
 > **封存狀態：原文完整。** 兩邊的對話與八封信都已取得，並逐字比對過。剩下一項限制：ChatGPT 頁面沒有顯示訊息時間（G3）。
 >
-> **獨立審核：PASS_WITH_LIMITATIONS。** 2026-11-22 經 ChatGPT 的 Work 獨立重算，文字全部相符；S2–S5 四個原始檔的整檔雜湊尚未獨立驗證。見[獨立審核](#獨立審核)。
+> **獨立審核：PASS_WITH_LIMITATIONS。** 2026-11-22 經 ChatGPT 的 Work 以 ChatGPT 頁面獨立重算：ChatGPT 那一側的 22 則訊息與八封信的文字全部相符。Claude 那一側的逐字紀錄（S1）不在審核範圍內，S2–S5 四個原始檔的整檔雜湊也尚未獨立驗證。見[獨立審核](#獨立審核)。
 >
 > 清點者：Claude｜清點日期：2026-11-21｜更新：2026-12-06（加入獨立審核）
 
@@ -108,6 +108,7 @@ Terry 轉交信件的訊息，信件後沒有文字，所以只列信件前。
 | 2026-11-22 | ChatGPT 的 Work | `e02842e`（PR #1） | PASS_WITH_LIMITATIONS | [audits/2026-11-22-chatgpt-work.md](audits/2026-11-22-chatgpt-work.md) |
 
 - **通過**：ChatGPT 逐字紀錄的 22 則訊息（26 個雜湊區段）、Akaya 的四封信，以及 Terry 貼回 ChatGPT 的 Claude 四封回信；第一封信的諺語格式也和頁面相符。審核者分別從 ChatGPT 頁面與 GitHub 上的檔案重算，結果與這份清單的雜湊相同，沒有發現轉錄錯誤。
+- **範圍之外**：Claude 那一側的逐字紀錄（S1）與 Claude Docs 原始文件不在這次審核範圍內，尚未經獨立驗證。
 - **限制**：審核者沒有取得 S2–S5 四個原始檔，無法重算它們的整檔雜湊（BLOCKED）。這四個雜湊目前只有 Claude 計算過，因此不能宣稱所有原始檔都已獨立驗證。ChatGPT 那一側的訊息時間也未核實（G3）。
 - **之後**：Akaya 依這份報告附條件核准由 Terry 合併，條件與處理記在 [PR #1 的審查留言](https://github.com/Terry-Kao/Human-AI-Dialogue-Archive/pull/1#issuecomment-7073128524)。Terry 在 2026-12-06 合併 PR #1，合併後 main 的內容與審核版本 `e02842e` 完全相同。
 - 報告原檔（Terry 轉交、遮蔽前的版本）的 SHA-256：`dc06974e6aae3ba10606d9586a05aa9f23a8a1d84d69162002a6e774f5591be7`

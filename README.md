@@ -8,7 +8,7 @@
 
 **English summary.** An open archive of a philosophical conversation between Terry (a human), Claude (Anthropic) and Akaya (Terry's name for ChatGPT) on whether humans and AI could still choose to walk together if AI one day had autonomy. The originals are in Traditional Chinese and are the authoritative version; this English note is only a reading aid. Nothing here claims that current AI systems are conscious, and agreement between two AI models is not independent validation.
 
-> **封存狀態：原文完整。** 兩邊的對話與八封信都已收錄，只缺 ChatGPT 那一側的訊息時間；文字並經 ChatGPT 的 Work 獨立審核，全部相符。詳見[來源清單](dialogues/2026-11-21/SOURCE_MANIFEST.md)。
+> **封存狀態：原文完整。** 兩邊的對話與八封信都已收錄，只缺 ChatGPT 那一側的訊息時間。ChatGPT 那一側的對話與八封信的文字，另經 ChatGPT 的 Work 獨立審核，全部相符；Claude 那一側的逐字紀錄不在審核範圍內（PASS_WITH_LIMITATIONS）。詳見[來源清單](dialogues/2026-11-21/SOURCE_MANIFEST.md)。
 
 ## 從哪裡開始讀
 

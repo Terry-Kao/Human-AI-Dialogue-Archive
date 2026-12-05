@@ -9,7 +9,7 @@
 
 ## 獨立審核
 
-- [2026-11-22：ChatGPT 的 Work](audits/2026-11-22-chatgpt-work.md)：審核 PR #1 的原文忠實性。文字全部相符；S2–S5 四個原始檔的整檔雜湊未能驗證（PASS_WITH_LIMITATIONS）。
+- [2026-11-22：ChatGPT 的 Work](audits/2026-11-22-chatgpt-work.md)：以 ChatGPT 頁面核對 PR #1。ChatGPT 那一側的 22 則訊息與八封信的文字全部相符；Claude 那一側的逐字紀錄不在範圍內，S2–S5 四個原始檔的整檔雜湊也未能驗證（PASS_WITH_LIMITATIONS）。
 
 ## 信件
 
