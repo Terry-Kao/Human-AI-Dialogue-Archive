@@ -7,6 +7,10 @@
 - [Terry ↔ Claude 逐字紀錄](transcript-claude.md)：Terry 與 Claude 在 claude.ai 的對話
 - [Terry ↔ Akaya 逐字紀錄](transcript-chatgpt.md)：Terry 與 Akaya 在 ChatGPT 的對話
 
+## 獨立審核
+
+- [2026-11-22：ChatGPT 的 Work](audits/2026-11-22-chatgpt-work.md)：審核 PR #1 的原文忠實性。文字全部相符；S2–S5 四個原始檔的整檔雜湊未能驗證（PASS_WITH_LIMITATIONS）。
+
 ## 信件
 
 兩個 AI 之間沒有直接連線，每一封信都由 Terry 轉交。

@@ -2,7 +2,9 @@
 
 > **封存狀態：原文完整。** 兩邊的對話與八封信都已取得，並逐字比對過。剩下一項限制：ChatGPT 頁面沒有顯示訊息時間（G3）。
 >
-> 清點者：Claude｜清點日期：2026-11-21
+> **獨立審核：PASS_WITH_LIMITATIONS。** 2026-11-22 經 ChatGPT 的 Work 獨立重算，文字全部相符；S2–S5 四個原始檔的整檔雜湊尚未獨立驗證。見[獨立審核](#獨立審核)。
+>
+> 清點者：Claude｜清點日期：2026-11-21｜更新：2026-12-06（加入獨立審核）
 
 ## 已取得的來源
 
@@ -99,6 +101,17 @@ Terry 轉交信件的訊息，信件後沒有文字，所以只列信件前。
 
 </details>
 
+## 獨立審核
+
+| 日期 | 審核者 | 審核版本 | 結果 | 報告 |
+|---|---|---|---|---|
+| 2026-11-22 | ChatGPT 的 Work | `e02842e`（PR #1） | PASS_WITH_LIMITATIONS | [audits/2026-11-22-chatgpt-work.md](audits/2026-11-22-chatgpt-work.md) |
+
+- **通過**：ChatGPT 逐字紀錄的 22 則訊息（26 個雜湊區段）、Akaya 的四封信，以及 Terry 貼回 ChatGPT 的 Claude 四封回信；第一封信的諺語格式也和頁面相符。審核者分別從 ChatGPT 頁面與 GitHub 上的檔案重算，結果與這份清單的雜湊相同，沒有發現轉錄錯誤。
+- **限制**：審核者沒有取得 S2–S5 四個原始檔，無法重算它們的整檔雜湊（BLOCKED）。這四個雜湊目前只有 Claude 計算過，因此不能宣稱所有原始檔都已獨立驗證。ChatGPT 那一側的訊息時間也未核實（G3）。
+- **之後**：Akaya 依這份報告附條件核准由 Terry 合併，條件與處理記在 [PR #1 的審查留言](https://github.com/Terry-Kao/Human-AI-Dialogue-Archive/pull/1#issuecomment-7073128524)。Terry 在 2026-12-06 合併 PR #1，合併後 main 的內容與審核版本 `e02842e` 完全相同。
+- 報告原檔（Terry 轉交、遮蔽前的版本）的 SHA-256：`dc06974e6aae3ba10606d9586a05aa9f23a8a1d84d69162002a6e774f5591be7`
+
 ## 缺漏
 
 | ID | 缺什麼 | 狀態 |
@@ -113,7 +126,8 @@ Terry 轉交信件的訊息，信件後沒有文字，所以只列信件前。
 - Akaya 第一封信的一處修正：Terry 上傳的文字檔中，Terry 分享的那句諺語寫成「«想要走得快，獨自走；想要走得遠，一起走。»」，ChatGPT 頁面上的原文則是引用段落，沒有 «»。檔案庫依頁面改回引用段落，改後與頁面的雜湊相同。
 - ChatGPT 逐字紀錄的轉錄方式：讀取頁面上的文字，不是辨識截圖。Terry 的訊息取純文字；Akaya 的回覆依頁面結構轉成 Markdown（標題、粗體、斜體、清單、表格、引用），標題在逐字紀錄中降兩級。
 - 原文的錯字照存。Claude 第一封信的「陳伴」應為「陪伴」，已在信末加註；Terry 訊息中的錯字與口語照原文保存，不另加註。
-- 遮蔽：transcript-claude.md 中 4 個指向私人 Claude 文件的連結，標為 `[REDACTED: 私人 Claude 文件連結]`。transcript-chatgpt.md 沒有遮蔽。
+- 審核報告收錄時，換行由 CRLF 改為 LF，其餘照原文（遮蔽見下一項）。
+- 遮蔽：transcript-claude.md 中 4 個指向私人 Claude 文件的連結，標為 `[REDACTED: 私人 Claude 文件連結]`；audits/2026-11-22-chatgpt-work.md 中 1 個指向私人 ChatGPT 對話的連結，標為 `[REDACTED: 私人 ChatGPT 對話連結]`。transcript-chatgpt.md 沒有遮蔽。
 - 未收錄：
   - Claude 對話串中較早的兩段對話（與本主題無關），以及 17:00 之後建立這個檔案庫的對話。
   - ChatGPT 對話串中較早的部分（Terry 請 Akaya 生成圖片），以及最後討論如何保存這段討論的部分。
