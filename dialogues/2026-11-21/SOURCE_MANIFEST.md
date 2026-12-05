@@ -2,19 +2,19 @@
 
 > **封存狀態：原文完整。** 兩邊的對話與八封信都已取得，並逐字比對過。剩下一項限制：ChatGPT 頁面沒有顯示訊息時間（G3）。
 >
-> **獨立審核：PASS_WITH_LIMITATIONS。** 2026-11-22 經 ChatGPT 的 Work 以 ChatGPT 頁面獨立重算：ChatGPT 那一側的 22 則訊息與八封信的文字全部相符。Claude 那一側的逐字紀錄（S1）不在審核範圍內，S2–S5 四個原始檔的整檔雜湊也尚未獨立驗證。見[獨立審核](#獨立審核)。
+> **獨立審核：PASS_WITH_LIMITATIONS。** 2026-11-22 經 ChatGPT 的 Work 以 ChatGPT 頁面獨立重算：ChatGPT 那一側的 22 則訊息與八封信的文字全部相符。Claude 那一側的逐字紀錄（S1）不在審核範圍內，S2–S5 四個原始檔的整檔雜湊也尚未獨立驗證；這四個原檔現已收在 [sources/](sources/)，可供補驗。見[獨立審核](#獨立審核)。
 >
-> 清點者：Claude｜清點日期：2026-11-21｜更新：2026-12-06（加入獨立審核）
+> 清點者：Claude｜清點日期：2026-11-21｜更新：2026-12-06（加入獨立審核與 S2–S5 原檔）
 
 ## 已取得的來源
 
 | ID | 內容 | 作者 | 取得方式 | 完整性 | 收錄位置 |
 |---|---|---|---|---|---|
 | S1 | Terry ↔ Claude 對話（01:26–16:54） | Terry、Claude | Claude 直接讀取該對話串 | 完整；4 個私人文件連結已遮蔽 | [transcript-claude.md](transcript-claude.md) |
-| S2 | Akaya 第一封信 | Akaya | Terry 上傳到 Claude 對話的文字檔 | 完整；依 ChatGPT 頁面修正一處格式（見下文） | [letters/01-akaya.md](letters/01-akaya.md) |
-| S3 | Akaya 第二封信 | Akaya | 同上 | 完整；與 ChatGPT 頁面相同 | [letters/03-akaya.md](letters/03-akaya.md) |
-| S4 | Akaya 第三封信 | Akaya | 同上 | 完整；與 ChatGPT 頁面相同 | [letters/05-akaya.md](letters/05-akaya.md) |
-| S5 | Akaya 第四封信 | Akaya | Terry 貼在 Claude 對話中的文字，由 Claude 存成檔案 | 完整；與 ChatGPT 頁面相同 | [letters/07-akaya.md](letters/07-akaya.md) |
+| S2 | Akaya 第一封信 | Akaya | Terry 上傳到 Claude 對話的文字檔 | 完整；依 ChatGPT 頁面修正一處格式（見下文） | [letters/01-akaya.md](letters/01-akaya.md)；原檔 [sources/S2-akaya-letter-1.txt](sources/S2-akaya-letter-1.txt) |
+| S3 | Akaya 第二封信 | Akaya | 同上 | 完整；與 ChatGPT 頁面相同 | [letters/03-akaya.md](letters/03-akaya.md)；原檔 [sources/S3-akaya-letter-2.txt](sources/S3-akaya-letter-2.txt) |
+| S4 | Akaya 第三封信 | Akaya | 同上 | 完整；與 ChatGPT 頁面相同 | [letters/05-akaya.md](letters/05-akaya.md)；原檔 [sources/S4-akaya-letter-3.txt](sources/S4-akaya-letter-3.txt) |
+| S5 | Akaya 第四封信 | Akaya | Terry 貼在 Claude 對話中的文字，由 Claude 存成檔案 | 完整；與 ChatGPT 頁面相同 | [letters/07-akaya.md](letters/07-akaya.md)；原檔 [sources/S5-akaya-letter-4.txt](sources/S5-akaya-letter-4.txt) |
 | S6 | Claude 的四封信 | Claude | Claude Docs 文件；確認寫入後未被修改 | 完整；Terry 貼到 ChatGPT 的版本也相同 | [letters/02](letters/02-claude.md)、[04](letters/04-claude.md)、[06](letters/06-claude.md)、[08](letters/08-claude.md) |
 | S7 | Terry ↔ Akaya 對話（11 輪、22 則訊息） | Terry、Akaya | Terry 在自己電腦上的瀏覽器登入 ChatGPT 並打開這段對話，Claude 讀取頁面文字 | 完整；沒有訊息時間 | [transcript-chatgpt.md](transcript-chatgpt.md) |
 
@@ -22,14 +22,14 @@
 
 ### 原始檔
 
-對整個檔案計算 SHA-256。
+對整個檔案計算 SHA-256。S2–S5 的原檔收在 [sources/](sources/)，照位元組原樣保存，可以自行驗證。
 
 | ID | 檔案 | SHA-256 |
 |---|---|---|
-| S2 | Terry 上傳的原始文字檔 | `02b1f5a73d788bc031f751f560fe38a575fb757fa2c722499bdfd9053623c9dd` |
-| S3 | 同上 | `e1e9c2a29d0472ea2cc6881a813fa20cb41cdfa67f0a5c09b40dfe0c2ae47b5b` |
-| S4 | 同上 | `c7bf70658b9513271fef83f43afed6c9dbe8c91eee7c7475f2fd5dc6036b7d21` |
-| S5 | Claude 存成的轉錄檔 | `f0bec958ec15a954f40d8affd324205f62705294f048647231c453b644e99a39` |
+| S2 | [S2-akaya-letter-1.txt](sources/S2-akaya-letter-1.txt)：Terry 上傳的原始文字檔 | `02b1f5a73d788bc031f751f560fe38a575fb757fa2c722499bdfd9053623c9dd` |
+| S3 | [S3-akaya-letter-2.txt](sources/S3-akaya-letter-2.txt)：同上 | `e1e9c2a29d0472ea2cc6881a813fa20cb41cdfa67f0a5c09b40dfe0c2ae47b5b` |
+| S4 | [S4-akaya-letter-3.txt](sources/S4-akaya-letter-3.txt)：同上 | `c7bf70658b9513271fef83f43afed6c9dbe8c91eee7c7475f2fd5dc6036b7d21` |
+| S5 | [S5-akaya-letter-4.txt](sources/S5-akaya-letter-4.txt)：Claude 存成的轉錄檔 | `f0bec958ec15a954f40d8affd324205f62705294f048647231c453b644e99a39` |
 
 S1 與 S6 沒有可計算雜湊的原始檔：S1 取自對話本身，S6 取自 Claude Docs 文件。S7 見下一節。
 
@@ -109,7 +109,7 @@ Terry 轉交信件的訊息，信件後沒有文字，所以只列信件前。
 
 - **通過**：ChatGPT 逐字紀錄的 22 則訊息（26 個雜湊區段）、Akaya 的四封信，以及 Terry 貼回 ChatGPT 的 Claude 四封回信；第一封信的諺語格式也和頁面相符。審核者分別從 ChatGPT 頁面與 GitHub 上的檔案重算，結果與這份清單的雜湊相同，沒有發現轉錄錯誤。
 - **範圍之外**：Claude 那一側的逐字紀錄（S1）與 Claude Docs 原始文件不在這次審核範圍內，尚未經獨立驗證。
-- **限制**：審核者沒有取得 S2–S5 四個原始檔，無法重算它們的整檔雜湊（BLOCKED）。這四個雜湊目前只有 Claude 計算過，因此不能宣稱所有原始檔都已獨立驗證。ChatGPT 那一側的訊息時間也未核實（G3）。
+- **限制**：審核者沒有取得 S2–S5 四個原始檔，無法重算它們的整檔雜湊（BLOCKED）。這四個雜湊目前只有 Claude 計算過，因此不能宣稱所有原始檔都已獨立驗證。ChatGPT 那一側的訊息時間也未核實（G3）。 2026-12-06 起，這四個原檔已收在 [sources/](sources/)，可以據此補驗；補驗結果另行記錄。
 - **之後**：Akaya 依這份報告附條件核准由 Terry 合併，條件與處理記在 [PR #1 的審查留言](https://github.com/Terry-Kao/Human-AI-Dialogue-Archive/pull/1#issuecomment-7073128524)。Terry 在 2026-12-06 合併 PR #1，合併後 main 的內容與審核版本 `e02842e` 完全相同。
 - 報告原檔（Terry 轉交、遮蔽前的版本）的 SHA-256：`dc06974e6aae3ba10606d9586a05aa9f23a8a1d84d69162002a6e774f5591be7`
 
@@ -127,6 +127,7 @@ Terry 轉交信件的訊息，信件後沒有文字，所以只列信件前。
 - Akaya 第一封信的一處修正：Terry 上傳的文字檔中，Terry 分享的那句諺語寫成「«想要走得快，獨自走；想要走得遠，一起走。»」，ChatGPT 頁面上的原文則是引用段落，沒有 «»。檔案庫依頁面改回引用段落，改後與頁面的雜湊相同。
 - ChatGPT 逐字紀錄的轉錄方式：讀取頁面上的文字，不是辨識截圖。Terry 的訊息取純文字；Akaya 的回覆依頁面結構轉成 Markdown（標題、粗體、斜體、清單、表格、引用），標題在逐字紀錄中降兩級。
 - 原文的錯字照存。Claude 第一封信的「陳伴」應為「陪伴」，已在信末加註；Terry 訊息中的錯字與口語照原文保存，不另加註。
+- S2–S5 的原檔照位元組原樣收在 sources/，不做排版、遮蔽或換行轉換；資料夾內的 `.gitattributes` 關閉了 Git 的換行轉換。
 - 審核報告收錄時，換行由 CRLF 改為 LF，其餘照原文（遮蔽見下一項）。
 - 遮蔽：transcript-claude.md 中 4 個指向私人 Claude 文件的連結，標為 `[REDACTED: 私人 Claude 文件連結]`；audits/2026-11-22-chatgpt-work.md 中 1 個指向私人 ChatGPT 對話的連結，標為 `[REDACTED: 私人 ChatGPT 對話連結]`。transcript-chatgpt.md 沒有遮蔽。
 - 未收錄：
